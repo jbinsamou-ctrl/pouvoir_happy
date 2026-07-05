@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pour GRACE - Surprise Magique</title>
+    <link rel="stylesheet" href="anniv.css">
+    <script src="anniv.js" defer></script>
+</head>
+<body>
+
+    <!-- INTERFACE 1 : LA CARTE PRINCIPALE -->
+    <div class="card-container" id="mainCard">
+        <div class="header-title">Ma chère</div>
+        <div class="crown">👑</div>
+        <div class="main-name">GRACE</div>
+        
+        <div class="side-messages-grid">
+            <div class="side-message msg-right-bottom">🌹 Une année où tu trouves la paix dans ton cœur.</div>
+            <div class="side-message msg-right-top">🌟 Une année où tu découvres la force de pardonner et de te pardonner.</div>
+            <div class="side-message msg-left-top">💫 Une année où chaque jour t’apporte une raison de sourire et d’espérer.</div>
+            <div class="side-message msg-left-bottom">😊 Une année pleine de bonheur et de joie.</div>
+        </div>
+
+        <div class="letter-box">
+            <p>Aujourd’hui, ton anniversaire est bien plus qu’une date : c’est un rappel que ta vie est précieuse, que ton sourire éclaire ceux qui t’entourent, et que malgré les erreurs ou les faiblesses, tu restes une personne digne d’amour et de bonheur.
+.</p>
+            <p>Personne n’est parfait, et c’est dans nos imperfections que se cache la beauté de l’humanité.</p>
+            <div class="heart-divider">♥</div>
+            <p>Tes fautes ne définissent pas qui tu es ; elles ne sont que des pierres sur le chemin qui te mène vers une meilleure version de toi-même.
+</p>
+            <p>Je souhaite que cette nouvelle année soit pour toi une renaissance :</p>
+            <div class="heart-divider">♥</div>
+            <p>Grâce, tu mérites le bonheur, tu mérites la lumière, tu mérites l’amour.<br> Que ce jour soit le début d’un chapitre rempli de joie, de succès et de sérénité.</p>
+        </div>
+
+        <!-- Bouton interactif avec l'ID openGiftBtn -->
+        <button class="cta-button" id="openGiftBtn">
+            <span>🎁</span> Ouvre ton cadeau magique <span>✨</span>
+        </button>
+    </div>
+
+    <!-- INTERFACE 2 : LE SPECTACLE MAGIQUE -->
+    <div id="dreamShow">
+        <canvas id="effectsCanvas"></canvas>
+        
+        <div class="dream-center-content">
+            <div class="glowing-heart">❤</div>
+            <div class="dream-name">Ma chère GRACE.</div>
+            <div class="dream-message">Avec toute mon affection, joyeux anniversaire.<br> Pouvoir MOUKETO</div>
+        </div>
+        
+        <button class="close-spectacle" onclick="stopDreamShow()">Retour à la carte</button>
+    </div>
+
+    <!-- ÉLÉMENT AUDIO POUR LA MUSIQUE DE FOND -->
+    <audio id="bgMusic" src="musique.mp3" loop></audio>
+
+</body>
+</html>
